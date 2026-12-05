@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>サポート | Hop Atlas</title>
+<meta name="description" content="Hop Atlasの使い方、バックアップと復元、よくある質問、お問い合わせ。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="Hop Atlas">
+<meta property="og:title" content="サポート | Hop Atlas">
+<meta property="og:description" content="Hop Atlasの使い方、バックアップと復元、よくある質問、お問い合わせ。">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+<header class="site-header"><div class="shell header-inner">
+<a class="brand" href="index.html"><img src="assets/icon.png" width="40" height="40" alt="">Hop Atlas</a>
+<nav class="site-nav" aria-label="メインメニュー"><a href="index.html">ホーム</a>
+<a href="support.html" aria-current="page">サポート</a>
+<a href="privacy.html">プライバシーポリシー</a>
+<a href="credits.html">クレジット</a></nav>
+</div></header>
+<main id="main" class="shell inner" tabindex="-1">
+<div class="page-intro"><h1>サポート</h1><p class="lead">Hop Atlasをご利用いただきありがとうございます。記録の付け方から、機種変更やデータの復旧までご案内します。</p></div>
+<nav class="jump" aria-label="ページ内メニュー"><a href="#usage">使い方</a><a href="#backup">バックアップ・復元</a><a href="#recovery">読み込めないとき</a><a href="#faq">よくある質問</a><a href="#contact">お問い合わせ</a></nav>
+<div class="prose">
+<section id="usage"><h2>基本の使い方</h2><dl>
+<dt>ビールとテイスティングを登録する</dt><dd>「記録」を開き、「ビール情報」で既存の銘柄を選ぶか、新しいビール名を入力します。「テイスティング記録」で飲んだ日や感想を入力し、「テイスティングを保存」を押します。</dd>
+<dt>写真や味わいを追加する</dt><dd>「写真」欄からライブラリの画像を選ぶか、カメラで撮影します。テイスティング記録の味覚プロファイルで、評価したい軸の値を設定します。</dd>
+<dt>記録を編集・削除する</dt><dd>ホームの記録などから対象のテイスティング詳細を開き、編集または削除を選びます。</dd>
+<dt>図鑑・カレンダー・店舗を見る</dt><dd>「図鑑」で銘柄やビアスタイルを確認できます。ホームのカレンダーで日付を選ぶと、その日の記録を見返せます。店舗一覧からお店を選ぶと、店舗情報や関連する記録を確認できます。</dd>
+<dt>傾向を振り返る</dt><dd>「分析」で集計期間を選び、スタイルや味わい、店舗ごとの傾向を確認します。</dd></dl></section>
+<section id="backup"><h2>バックアップ・データ移行</h2>
+<h3>書き出すファイルを選ぶ</h3><dl>
+<dt>JSONバックアップ</dt><dd>銘柄・記録・店舗・設定を保存します。写真本体は含まれず、復元時に写真の紐づけが解除されます。</dd>
+<dt>写真付きZIP完全バックアップ</dt><dd>記録・設定と対象の写真本体をまとめて保存します。写真の引き継ぎにはZIPを使ってください。欠損写真や外部参照がある場合は出力できないことがあります。</dd>
+<dt>分析用CSV</dt><dd>「分析用データ出力」から銘柄・記録・店舗・結合データを書き出せます。表計算や分析向けの形式で、復元には使えません。</dd></dl>
+<h3>保存して新しいiPhoneに移す</h3><ol>
+<li>旧端末の「設定」内の「バックアップ・復元」で「バックアップ」を選び、形式を選択します。</li>
+<li>出力ファイルを共有メニューから「ファイルに保存」などで、iCloud Drive等の新端末から参照できるアプリ外の保存先に保存します。機種変更やアプリ削除の前に、保存先でファイルを確認してください。</li>
+<li>新端末の「バックアップ・復元」で「復元」を選び、対応する形式のファイルを選択します。件数と確認画面を確認して実行します。</li></ol>
+<div class="notice"><p><strong>復元は現在の記録を置き換えます。</strong> 実行前に、現在の記録も外部にバックアップしてください。出力ファイルはアプリ独自の暗号化を行っていないため、共有先や保管場所にご注意ください。</p></div>
+<h3>初期化と取り消し</h3><p>設定の「すべてのデータを初期化」は記録と設定を初期状態に戻します。写真本体と初期化直前のデータは端末内に残ります。「直前の復元・初期化を取り消す」は端末内に保持した1世代分を使って前の状態を戻す操作です。外部バックアップも保管してください。</p></section>
+<section id="recovery"><h2>保存データを読み込めないとき</h2><p>復旧画面で「再読み込み」を試してください。復元や初期化が選べる場合は、正常なZIPまたはJSONバックアップからの復元を優先してください。復旧操作の前に、読み込めなかった生データを端末内の別領域に退避します。</p><p>「現在の生データを書き出す」で保全用ファイルを保存できる場合があります。このファイルは通常の復元用バックアップとは形式が異なります。正常なバックアップがなく初期化を選ぶ場合、以前の記録は表示されなくなります。退避した生データや写真が端末内に残ることがあります。</p></section>
+<section id="faq"><h2>よくある質問</h2>
+<details><summary>アカウント登録は必要ですか？</summary><p>必要ありません。端末間のアプリ独自の自動同期はありません。</p></details>
+<details><summary>インターネット接続は必要ですか？</summary><p>端末に保存した記録の閲覧・編集ができます。Web検索、地図、外部画像、オンライン保存先を使うときは通信が必要です。</p></details>
+<details><summary>データはどこに保存されますか？</summary><p>記録・設定はアプリのローカルストレージ、選択・撮影した写真はアプリのファイル領域に保存します。</p></details>
+<details><summary>機種変更で引き継げますか？</summary><p>旧端末でバックアップをアプリ外へ書き出し、新端末で復元します。写真を含める場合はZIPを選んでください。</p></details>
+<details><summary>写真もバックアップできますか？</summary><p>写真付きZIP完全バックアップで対象の写真本体を保存できます。元の写真が欠損している場合は、出力できないことがあります。</p></details>
+<details><summary>JSONとZIPの違いは何ですか？</summary><p>JSONは記録・設定が対象です。ZIPは対象の写真本体も含みます。JSON復元では写真の紐づけが解除されます。</p></details>
+<details><summary>アプリを削除するとどうなりますか？</summary><p>iOSの「Appを削除」では通常、アプリ内のデータも削除されます。必要なデータを先にアプリ外へ保存してください。</p></details>
+<details><summary>バックアップから復元できない場合は？</summary><p>出力元とファイル形式を確認し、ファイルを端末で開ける状態にしてください。現在のデータと元ファイルを保持し、表示されたエラーを控えてください。</p></details>
+<details><summary>写真が表示されない場合は？</summary><p>JSON復元後は写真が紐づきません。「設定」の写真ストレージで欠損件数を確認し、必要に応じて元の画像を登録し直してください。ZIPを復元すると現在の記録を置き換えるため、事前に書き出してください。</p></details>
+<details><summary>写真やカメラへのアクセス権限は変更できますか？</summary><p>iOSの設定でHop Atlasの写真・カメラへのアクセスを変更できます。</p></details>
+<details><summary>CSVは何に使えますか？</summary><p>表計算ソフトで記録の集計や分析ができます。アプリに復元するための形式ではありません。</p></details>
+<details><summary>保存データを読み込めなくなった場合は？</summary><p><a href="#recovery">保存データを読み込めないとき</a>の手順をご確認ください。</p></details>
+<details><summary>不具合や改善要望はどこに連絡すればよいですか？</summary><p><a href="#contact">お問い合わせ</a>をご確認ください。</p></details>
+</section>
+<section id="contact"><h2>お問い合わせ</h2><p id="contact-address">お問い合わせ先は準備中です。</p><!-- 確認済みのアドレスで本文と mailto を設定 -->
+<p>不具合や改善要望については、アプリのバージョン、iPhoneの機種、iOSのバージョン、発生した問題と直前の操作をお知らせください。必要に応じて個人情報を隠したスクリーンショットを添えてください。</p><p>パスワード、Apple Accountの認証情報、個人情報を含むバックアップや生データは送信しないでください。</p></section></div>
+</main>
+<footer class="site-footer"><div class="shell footer-inner">
+<p>© Hop Atlas</p><!-- 著作権者名の確認後に更新 -->
+<nav class="site-nav" aria-label="フッターメニュー"><a href="index.html">ホーム</a>
+<a href="support.html" aria-current="page">サポート</a>
+<a href="privacy.html">プライバシーポリシー</a>
+<a href="credits.html">クレジット</a></nav>
+</div></footer>
+</body>
+</html>

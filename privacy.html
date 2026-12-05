@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プライバシーポリシー | Hop Atlas</title>
+<meta name="description" content="Hop AtlasのiOSアプリが扱うデータ、端末内保存、外部共有、復旧、削除に関する方針。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="Hop Atlas">
+<meta property="og:title" content="プライバシーポリシー | Hop Atlas">
+<meta property="og:description" content="Hop AtlasのiOSアプリが扱うデータ、端末内保存、外部共有、復旧、削除に関する方針。">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+<header class="site-header"><div class="shell header-inner">
+<a class="brand" href="index.html"><img src="assets/icon.png" width="40" height="40" alt="">Hop Atlas</a>
+<nav class="site-nav" aria-label="メインメニュー"><a href="index.html">ホーム</a>
+<a href="support.html">サポート</a>
+<a href="privacy.html" aria-current="page">プライバシーポリシー</a>
+<a href="credits.html">クレジット</a></nav>
+</div></header>
+<main id="main" class="shell inner" tabindex="-1">
+<div class="page-intro"><h1>プライバシーポリシー</h1><p class="lead">Hop AtlasのiOSアプリにおけるデータの利用、保存、共有、削除について説明します。</p><p class="status">制定日・最終更新日　公開時に掲載</p></div><nav class="jump" aria-label="目次"><a href="#article-1">基本方針</a><a href="#article-2">取り扱う情報</a><a href="#article-3">利用目的</a><a href="#article-4">保存先</a><a href="#article-5">写真・カメラ</a><a href="#article-6">バックアップ・復元</a><a href="#article-7">保存データの破損・復旧</a><a href="#article-8">外部通信・第三者サービス</a><a href="#article-9">広告・解析・トラッキング</a><a href="#article-10">第三者への提供</a><a href="#article-11">保持・削除</a><a href="#article-12">お問い合わせ</a><a href="#article-13">ポリシーの変更</a></nav><div class="prose"><section id="article-1"><h2>第1条　基本方針</h2><p>Hop Atlasはクラフトビールの記録と振り返りを支援するiOSアプリです。この方針は、端末内で扱う情報、利用者が選ぶ外部サービス、お問い合わせで開発者が受け取る情報の取り扱いを説明します。</p></section>
+<section id="article-2"><h2>第2条　取り扱う情報</h2><p>端末内で、銘柄、ブルワリー、スタイル、飲酒日、評価・感想、味覚プロファイル、店舗情報、写真・写真参照、設定、バックアップや復旧に必要な管理情報を扱います。開発者は通常の記録操作を通じてこれらの情報を収集しません。メールで連絡した場合は、開発者が送信元のアドレス、本文、添付資料を受け取ります。</p></section>
+<section id="article-3"><h2>第3条　利用目的</h2><p>記録の保存・表示、検索・分類、端末内での集計・分析、写真管理、バックアップ・復元、保存データの障害復旧に利用します。お問い合わせで受け取った情報は、調査と回答に利用します。</p></section>
+<section id="article-4"><h2>第4条　保存先</h2><p>記録と設定はiOSアプリ内のローカルストレージ（AsyncStorage）に、選択・撮影した写真はアプリのファイル領域に保存します。書き出しや取り込みでは一時ファイルを扱う場合があります。アカウントは不要で、アプリ独自のサーバーへの記録の送信や同期はありません。iOSの設定によって、アプリデータがOSのバックアップに含まれる場合があります。共有・保存操作で選んだアプリ外の保存先にもファイルが移動する場合があります。</p></section>
+<section id="article-5"><h2>第5条　写真・カメラ</h2><p>利用者が選んだ写真や撮影した画像を、ビールや店舗などの記録と表示に利用します。操作に応じてアクセスの許可を求めることがあります。許可はiOSの設定で変更できます。選択・撮影した写真をアプリが自動的に外部へ送信することはありません。</p></section>
+<section id="article-6"><h2>第6条　バックアップ・復元</h2><p>JSONには記録・設定と写真の参照情報が含まれます。写真本体を含む形式は写真付きZIP完全バックアップです。分析用CSVには、選んだ種類に応じて銘柄、記録、店舗などの情報が含まれます。アプリ独自のファイル暗号化は行っていません。iCloud Driveなど利用者が指定した保存先や共有先に渡る場合があるため、保管場所と共有先を確認してください。復元は現在の記録を置き換えます。JSON復元では写真の紐づけが外れます。</p></section>
+<section id="article-7"><h2>第7条　保存データの破損・復旧</h2><p>破損した保存データは復元・初期化で置き換える前に、生データのまま端末内の別領域に退避します。画面から生データをアプリ外へ書き出せる場合があります。正常なデータの復元・初期化では、取り消し用のデータも1世代保持します。</p><p>書き換え中は復旧用ジャーナルで変更前の状態を記録し、中断後の整合性確認や巻き戻しに使います。ZIP復元で新規作成する候補写真は管理記録で識別し、再起動後に安全に確認できる未使用の候補を整理します。確定済みの写真や状態を確認できない写真は保持します。初期化の後も、退避データや写真が残る場合があります。</p></section>
+<section id="article-8"><h2>第8条　外部通信・第三者サービス</h2><p>銘柄や店舗の検索、Google マップを開く操作では、名称や所在地などを含む検索語が送られます。外部サイトを開く場合や外部URLの画像が表示される場合には、接続先へIPアドレスなどの通信情報が伝わる場合があります。共有や外部保存は利用者が選んだアプリやサービスを通じて行われます。iOSと配布基盤による診断はOSの設定と提供元の方針に従います。<a href="https://policies.google.com/privacy?hl=ja">Googleのプライバシーポリシー</a>、<a href="https://www.apple.com/jp/legal/privacy/">Appleのプライバシーポリシー</a>をご確認ください。</p></section>
+<section id="article-9"><h2>第9条　広告・解析・トラッキング</h2><p>アプリには広告配信、利用状況を送信するアクセス解析、自動クラッシュレポート用のSDKを組み込んでいません。広告識別子を利用したトラッキングは行いません。アプリの分析画面では、端末内にあるビールの記録を集計します。</p></section>
+<section id="article-10"><h2>第10条　第三者への提供</h2><p>開発者は通常の記録操作で登録情報を受け取らず、販売や提供を行いません。検索・閲覧・共有を利用者が選んだ場合は、その操作に必要な情報が相手先のサービスに渡ることがあります。</p></section>
+<section id="article-11"><h2>第11条　保持・削除</h2><p>記録や写真の紐づけはアプリ内で削除できます。写真本体は記録や紐づけの削除後も残ることがあります。初期化は記録や設定を初期状態に戻す操作で、写真本体と退避データが残ります。取り消し用の1世代は次回の復元・初期化・取り消しが成功する際に置き換わります。取り消し用データや破損データの退避に、期限による自動削除はありません。</p><p>iOSの「Appを削除」で通常は端末内のアプリデータが削除されます。OSバックアップに含まれるデータやアプリ外のコピーは、各保存先で管理・削除してください。開発者に送った問い合わせ情報の削除については、下記窓口へご連絡ください。問い合わせ情報の保持期間は公開前に確定します。</p></section>
+<section id="article-12"><h2>第12条　お問い合わせ</h2><p>アプリおよび本ポリシーに関するご連絡は、<a href="support.html#contact">サポートのお問い合わせ欄</a>をご確認ください。</p></section>
+<section id="article-13"><h2>第13条　ポリシーの変更</h2><p>アプリの機能や運用が変わる場合は、このページに改定後の内容と更新日を掲載します。</p></section></div>
+</main>
+<footer class="site-footer"><div class="shell footer-inner">
+<p>© Hop Atlas</p><!-- 著作権者名の確認後に更新 -->
+<nav class="site-nav" aria-label="フッターメニュー"><a href="index.html">ホーム</a>
+<a href="support.html">サポート</a>
+<a href="privacy.html" aria-current="page">プライバシーポリシー</a>
+<a href="credits.html">クレジット</a></nav>
+</div></footer>
+</body>
+</html>
